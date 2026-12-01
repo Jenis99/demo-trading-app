@@ -15,6 +15,10 @@ Google News (India edition), and nseindia.com's announcements and deals pages.
 Paper (practice) trading is the default. In live mode you place every order
 yourself in your broker's app (Zerodha Kite, Groww, Upstox, Angel One, Dhan...).
 
+> **New to this? Start with the [Beginner's Guide](BEGINNER-GUIDE.md):** words
+> explained, one-time setup, your first practice day step by step, and fixes
+> for common problems.
+
 > Adapted for India from the US [Day Trader skill](https://github.com/Jakeschincariol/day-trader-skill)
 > by Jake Schincariol (MIT). Same methods; Indian market, data, rules and costs.
 
@@ -25,7 +29,7 @@ yourself in your broker's app (Zerodha Kite, Groww, Upstox, Angel One, Dhan...).
 After you upload this folder to your GitHub account, paste this into Claude:
 
 ```
-https://github.com/Jenis99/india-day-trader-skill
+https://github.com/YOUR-GITHUB-NAME/india-day-trader-skill
 
 install skill
 ```
@@ -33,7 +37,7 @@ install skill
 Or in Claude Code, as a plugin:
 
 ```
-/plugin marketplace add Jenis99/india-day-trader-skill
+/plugin marketplace add YOUR-GITHUB-NAME/india-day-trader-skill
 /plugin install india-day-trader-skill@india-day-trader-skill
 ```
 
@@ -41,7 +45,7 @@ Installed as a plugin, the skills show up as `/india-day-trader-skill:india-scan
 and so on. For plain `/india-scanner`, copy the folders instead:
 
 ```bash
-git clone https://github.com/Jenis99/india-day-trader-skill.git
+git clone https://github.com/YOUR-GITHUB-NAME/india-day-trader-skill.git
 cp -r india-day-trader-skill/skills/india-* ~/.claude/skills/
 ```
 
@@ -58,7 +62,7 @@ cp -r india-day-trader-skill/skills/india-* ~/.claude/skills/
 cd india-day-trader-skill
 git init && git add -A && git commit -m "India Day Trader skill"
 git branch -M main
-git remote add origin https://github.com/Jenis99/india-day-trader-skill.git
+git remote add origin https://github.com/YOUR-GITHUB-NAME/india-day-trader-skill.git
 git push -u origin main
 ```
 
